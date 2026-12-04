@@ -1,0 +1,594 @@
+@charset "UTF-8";
+
+html * {
+    margin: 0;
+    padding: 0;
+}
+
+/* 
+ベースカラー：#faf7f2
+メインカラー：#e6dccb
+アクセントカラー：#9bb09d
+バランスカラー：#4a443f
+*/
+
+body {
+    background-color: #faf7f2;
+    color: #4a443f;
+    font-family: "Yu Gothic", "游ゴシック", "Meiryo", sans-serif;
+    line-height: 2em;
+    letter-spacing: 0.1em;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a {
+    text-decoration: none;
+    color: #4a443f;
+}
+
+
+/* ヘッダー */
+.logo {
+    width: 140px;
+    padding-top: 30px;
+    padding-left: 10px;
+    fill: #4a443f;
+}
+
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background-color: #e6dccb;
+    height: 80px;
+}
+
+.naka {
+    height: 80px;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav li {
+    margin-left: 30px;
+}
+
+.nav a {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 17px;
+    padding-bottom: 4px;
+}
+
+.nav a:hover,
+.nav a.now {
+    color: #9bb09d;
+    border-bottom: 2px solid #9bb09d;
+}
+
+/* ==========================
+TOP
+========================== */
+
+/*ファーストビュー */
+.firstview {
+    position: relative;
+    background-image: url("../images/main.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    width: 100%;
+    aspect-ratio: 7/3;
+}
+
+.firstview .naka {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    position: relative;
+}
+
+.open {
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #faf7f2;
+    font-family: "Bodoni MT Black", "Broadway", serif;
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    white-space: nowrap;
+}
+
+.catchcopy {
+    color: #faf7f2;
+    position: absolute;
+    right: 8%;
+    top: 10%;
+    writing-mode: vertical-rl;
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 0.3em;
+    line-height: 2;
+    text-shadow: 1px 1px 10px #e6dccb;
+}
+
+.catchcopy2 {
+    display: inline-block;
+    padding-top: 1.5em;
+}
+
+/*  メインコンテンツ*/
+.main {
+    width: 880px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+
+.campaign,
+.products {
+    padding-bottom: 60px;
+    margin-bottom: 60px;
+    border-bottom: 1px solid #e6dccb;
+}
+
+/* 見出し */
+.sub {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 15px;
+    letter-spacing: 0.2em;
+    color: #9bb09d;
+    margin-bottom: 4px;
+}
+
+.title {
+    display: inline-block;
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    padding: 0 2em;
+    padding-bottom: 8px;
+    margin-bottom: 28px;
+    border-bottom: 3px double #9bb09d;
+}
+
+.naiyou {
+    font-size: 15px;
+    margin-bottom: 25px;
+    line-height: 2em;
+}
+
+/* キャンペーン特典*/
+.tokuten {
+    background-color: #faf7f2;
+    border: 2px solid #9bb09d;
+    border-radius: 30px;
+    padding: 24px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left {
+    width: 560px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #9bb09d;
+    color: #faf7f2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    padding: 2px 13px;
+    margin-bottom: 20px;
+}
+
+.left h3 {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.left p {
+    font-size: 10px;
+    line-height: 1.5em;
+}
+
+.right {
+    width: 230px;
+    text-align: right;
+    border-left: 1px solid #e6dccb;
+    padding-left: 20px;
+}
+
+.nitiji {
+    font-size: 13px;
+}
+
+.date {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 4px 0;
+}
+
+.time {
+    font-size: 12px;
+    color: #9bb09d;
+    font-weight: bold;
+}
+
+/* おすすめ商品 */
+.itemtati {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.item {
+    width: 240px;
+    background-color: #e6dccb;
+    border-radius: 30px;
+    padding: 18px;
+    text-align: center;
+}
+
+.item img {
+    width: 80%;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #faf7f2;
+    border-radius: 50%;
+}
+
+.item .category {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 11px;
+    text-align: center;
+    margin-bottom: 3px;
+    letter-spacing: 0.2em;
+}
+
+.item h3 {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.item p {
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.5em;
+    text-align: center;
+}
+
+/* 商品一覧ボタン */
+.center {
+    text-align: center;
+}
+
+.button {
+    display: inline-block;
+    background-color: #9bb09d;
+    color: #faf7f2;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    padding: 12px 42px;
+}
+
+.button:hover {
+    background-color: #4a443f;
+}
+
+/* ニュース */
+.news ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.news ul li {
+    padding: 20px 0 20px 160px;
+    border-bottom: 1px dotted #4a443f;
+    text-indent: -160px;
+}
+
+.news ul li time {
+    display: inline-block;
+    width: 160px;
+    font-weight: bold;
+    text-indent: 0;
+}
+
+/* フッター */
+.footer {
+    background-color: #e6dccb;
+    padding: 32px 0;
+    text-align: center;
+}
+
+.brand {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 20px;
+    letter-spacing: 0.12em;
+    margin-bottom: 6px;
+}
+
+.info {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.copy {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+}
+
+/* ==========================
+   下層ページ共通
+========================== */
+.page_top {
+    background-color: #e6dccb;
+    padding: 50px 0 40px;
+    text-align: center;
+}
+
+.page_top h2 {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+}
+
+.sec {
+    padding-bottom: 60px;
+    margin-bottom: 60px;
+    border-bottom: 1px solid #e6dccb;
+}
+
+.sec_end {
+    padding-bottom: 20px;
+}
+
+/* ==========================
+   ABOUT
+=========================== */
+.waku {
+    background-color: #e6dccb;
+    border-radius: 30px;
+    padding: 40px;
+    text-align: center;
+}
+
+.catch {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    margin-bottom: 20px;
+}
+
+.omoi {
+    font-size: 12px;
+}
+
+.narabi {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.point {
+    width: 236px;
+    background-color: #faf7f2;
+    border: 2px solid #9bb09d;
+    border-radius: 30px;
+    padding: 24px 20px;
+    text-align: center;
+}
+
+.num {
+    display: inline-block;
+    background-color: #9bb09d;
+    color: #faf7f2;
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 12px;
+    padding: 2px 14px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.point h3 {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.point p {
+    font-size: 12px;
+    line-height: 1.7em;
+    text-align: left;
+}
+
+/* ==========================
+   PRODUCTS
+========================== */
+.cat_menu {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cat_menu a {
+    display: inline-block;
+    border: 1px solid #9bb09d;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-family: "Yu Mincho", "游明朝", serif;
+    margin: 0 6px 10px;
+}
+
+.cat_menu a:hover {
+    background-color: #9bb09d;
+    color: #faf7f2;
+}
+
+.price {
+    font-size: 12px;
+    color: #9bb09d;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.setsumei {
+    font-size: 12px;
+    margin-bottom: 28px;
+    line-height: 1.8em;
+}
+
+/* ==========================
+   GIFT
+========================== */
+.gift_img {
+    width: 70%;
+    margin-bottom: 15px;
+    border: 1px solid #faf7f2;
+    border-radius: 20px;
+}
+
+.step {
+    width: 236px;
+    border: 2px solid #9bb09d;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #faf7f2;
+}
+
+.step h4 {
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 16px;
+    color: #9bb09d;
+    margin-bottom: 8px;
+}
+
+.step p {
+    font-size: 13px;
+    line-height: 1.6em;
+}
+
+/* ==========================
+   ACCESS
+========================== */
+.hyou {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.hyou th,
+.hyou td {
+    padding: 16px 20px;
+    border-bottom: 1px dotted #4a443f;
+    text-align: left;
+}
+
+.hyou tr:last-child th,
+.hyou tr:last-child td {
+    border-bottom: none;
+}
+
+.hyou th {
+    width: 220px;
+    font-family: "Yu Mincho", "游明朝", serif;
+    background-color: #e6dccb;
+}
+
+.hyou td {
+    background-color: #ffffff;
+}
+
+.chizu {
+    width: 100%;
+    height: 360px;
+    border: 2px solid #9bb09d;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.chizu iframe {
+    width: 100%;
+    height: 100%;
+}
+
+/* ==========================
+   CONTACT
+========================== */
+.form_waku {
+    background-color: #e6dccb;
+    border-radius: 30px;
+    padding: 40px;
+}
+
+.gyou {
+    margin-bottom: 24px;
+}
+
+.gyou label {
+    display: block;
+    font-family: "Yu Mincho", "游明朝", serif;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.hissu {
+    background-color: #9bb09d;
+    color: #faf7f2;
+    font-size: 11px;
+    padding: 2px 8px;
+    margin-left: 8px;
+    border-radius: 4px;
+}
+
+.nyuryoku {
+    width: 760px;
+    padding: 12px 15px;
+    border: 1px solid #9bb09d;
+    border-radius: 10px;
+    background-color: #faf7f2;
+    color: #4a443f;
+    font-family: "Yu Gothic", "游ゴシック", "Meiryo", sans-serif;
+    font-size: 15px;
+}
+
+.nyuryoku_dai {
+    width: 760px;
+    height: 160px;
+    padding: 12px 15px;
+    border: 1px solid #9bb09d;
+    border-radius: 10px;
+    background-color: #faf7f2;
+    color: #4a443f;
+    font-family: "Yu Gothic", "游ゴシック", "Meiryo", sans-serif;
+    font-size: 15px;
+}
+
+.soushin {
+    border: none;
+    font-family: "Yu Mincho", "游明朝", serif;
+}
